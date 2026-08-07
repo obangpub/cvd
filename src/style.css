@@ -1013,3 +1013,144 @@ h1 {
     padding: 0.6rem 0;
   }
 }
+
+/* ==========================================================================
+   Dual-figure exploration page
+   ========================================================================== */
+
+.dual-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.dual-header h1 {
+  font-size: 1.4rem;
+}
+
+.dual-sub {
+  color: #bbb;
+  margin: 0;
+  line-height: 1.5;
+  max-width: 70ch;
+}
+
+.dual-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: end;
+  padding: 1rem;
+  background: #2a2a2a;
+  border-radius: 6px;
+}
+
+.dual-controls label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+  color: #ccc;
+}
+
+.dual-controls input[type="text"],
+.dual-controls input[type="number"],
+.dual-controls select {
+  background: #1a1a1a;
+  color: #eee;
+  border: 1px solid #444;
+  border-radius: 4px;
+  padding: 0.4rem 0.5rem;
+  font-size: 0.95rem;
+  font-family: inherit;
+  min-width: 5rem;
+}
+
+.dual-controls input[type="text"] {
+  width: 3rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+.dual-controls button,
+.dual-readouts button {
+  background: #3a4a6a;
+  color: #eee;
+  border: 1px solid #4a5a7a;
+  border-radius: 4px;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.dual-controls button:hover,
+.dual-readouts button:hover {
+  background: #4a5a7a;
+}
+
+.dual-canvases {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+.dual-canvases figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.dual-canvases figcaption {
+  color: #bbb;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.dual-canvases canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #222;
+  border-radius: 6px;
+}
+
+.dual-readouts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 0.75rem 1rem;
+  background: #2a2a2a;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  color: #ccc;
+}
+
+.dual-readouts strong {
+  color: #eee;
+  font-variant-numeric: tabular-nums;
+}
+
+.dual-notes {
+  color: #bbb;
+  line-height: 1.5;
+  max-width: 70ch;
+}
+
+.dual-notes h2 {
+  font-size: 1.1rem;
+  color: #eee;
+  margin: 0 0 0.5rem;
+}
+
+.dual-notes p {
+  margin: 0 0 0.75rem;
+}
+
+@media (max-width: 640px) {
+  .dual-canvases {
+    grid-template-columns: 1fr;
+  }
+}
